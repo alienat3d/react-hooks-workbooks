@@ -1,0 +1,114 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-size: 20px;
+  text-align: center;
+}
+
+body {
+  position: relative;
+}
+
+h1 {
+  position: absolute;
+  top: 10rem;
+  left: 50%;
+  translate: -50% 0;
+  font-size: 30px;
+}
+
+button {
+  position: absolute;
+  top: 15rem;
+  left: 50%;
+  translate: -50% 0;
+  user-select: none;
+  line-height: 1;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+  font-weight: 700;
+}
+
+li:first-child {
+  color: red;
+}
+li:nth-child(2){
+  color: orange;
+}
+li:nth-child(3){
+  color: yellow;
+}
+li:nth-child(4){
+  color: greenyellow;
+}
+li:nth-child(5) {
+  color: cyan;
+}
+li:nth-child(6) {
+  color: blue;
+}
+li:nth-child(7) {
+  color: blueviolet;
+}
+li:nth-child(8) {
+  color: dimgrey;
+}
+li:nth-child(9) {
+  color: beige;
+}
+li:nth-child(10) {
+  color: lightsalmon;
+}
+
+.show-hide-btn {
+  top: initial;
+  bottom: 10px;
+}
+
+.listScroll__list {
+  height: 200px;
+  overflow-y: scroll;
+}
+
+.listScroll__add-num-btn {
+  top: 15px;
+}
+
+.timer-btns {
+  position: absolute;
+  top: 0;
+  right: 10rem;
+}
+
+.timer-btns button {
+  border: 1px solid crimson;
+}
+
+.timer-btns button:first-child {
+  position: absolute;
+  top: 10rem;
+  border-color: greenyellow;
+}
+
+.counter {
+  display: block;
+
+  button {
+    position: static;
+    margin: 0 auto;
+    padding: 0.3em 0.8em 0.5em;
+    display: block;
+    translate: 0;
+    font-size: 30px;
+  }
+
+  .cyan {
+    font-weight: 700;
+    font-size: 42px;
+    color: cyan;
+  }
+}
