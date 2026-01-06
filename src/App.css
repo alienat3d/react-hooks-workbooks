@@ -112,3 +112,8 @@ li:nth-child(10) {
     color: cyan;
   }
 }
+
+.minus-btn {
+  top: auto;
+  bottom: 64%;
+}
